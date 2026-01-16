@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Essence | Perfumería de Lujo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap">
+    <link rel="stylesheet" href="css/style_index.css">
+</head>
+<body>
+    <!-- Botón flotante WhatsApp -->
+    <button class="whatsapp-float" id="whatsappFloat">
+        <i class="fab fa-whatsapp"></i>
+    </button>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-wind"></i>
+                <h1>Essence<span>Perfumes</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#products">Colección</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon" id="openCart">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero con chispas doradas -->
+    <section class="hero" id="home">
+        <!-- Contenedor de chispas -->
+        <div class="sparkles-container" id="sparklesContainer"></div>
+        
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h2>Descubre la <span>esencia</span> de tu personalidad</h2>
+            <p>Perfumes exclusivos creados con las más finas esencias naturales. Encuentra tu fragancia ideal entre nuestra colección de aromas únicos.</p>
+            <a href="#products" class="btn">
+                <i class="fas fa-gem"></i> Explorar Colección
+            </a>
+        </div>
+    </section>
+
+    <!-- Productos hay un file js que los maneja para agragar mas de forma facil -->
+    <section class="container" id="products">
+        <h2 style="text-align: center; font-size: 2.8rem; color: var(--azul-oscuro); margin-bottom: 50px; font-family: var(--familia-titulo);">
+            Nuestra Colección
+        </h2>
+        <div class="products-grid" id="productsGrid">
+            <!-- Los productos se generan dinámicamente -->
+        </div>
+    </section>
+
+    <!-- Carrito de Compras - SIN PARPADEO -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-container">
+            <div class="cart-header">
+                <h2><i class="fas fa-shopping-bag"></i> Tu Carrito</h2>
+                <button class="close-cart" id="closeCart">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="cart-items" id="cartItems">
+                <div class="cart-empty" id="emptyCart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <p>Tu carrito está vacío</p>
+                    <p style="font-size: 1rem; margin-top: 10px;">Agrega productos para comenzar</p>
+                </div>
+            </div>
+            
+            <div class="cart-summary" id="cartSummary" style="display: none;">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">$0.00</span>
+                </div>
+                <button class="btn" id="checkoutBtn" style="width: 100%; padding: 15px;">
+                    <i class="fab fa-whatsapp"></i> Comprar por WhatsApp
+                </button>
+                <p style="text-align: center; margin-top: 15px; font-size: 0.9rem; color: #666;">
+                    Serás redirigido a WhatsApp para finalizar tu compra
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Essence Perfumes</h3>
+                    <p>Tienda especializada en perfumes exclusivos y fragancias únicas. Calidad y elegancia en cada esencia.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Elegante 123, Ciudad</p>
+                    <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+                    <p><i class="fas fa-envelope"></i> info@essenceperfumes.com</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Enlaces</h3>
+                    <a href="#home">Inicio</a>
+                    <a href="#products">Productos</a>
+                    <a href="#about">Nosotros</a>
+                    <a href="#contact">Contacto</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Essence Perfumes. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+   <script src="js/jsCode.js"></script>
+</body>
+</html>
